@@ -1,0 +1,4 @@
+PyQt5==5.15.9
+mysql-connector-python==8.0.33
+matplotlib==3.7.1
+numpy==1.24.3 
